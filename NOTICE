@@ -1,0 +1,12 @@
+streaming-jacobian-lens
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It implements, for models larger than GPU memory, the Jacobian lens estimator of Anthropic's jacobian-lens
+(https://github.com/anthropics/jacobian-lens), which is licensed under the Apache License, Version 2.0.
+It uses that package (imported as jlens) to build and merge lenses and, in a self-test, its tiny test model.
+It also follows that package's conventions: the cotangent and position masking of jacobian_for_prompt
+(SKIP_FIRST_N_POSITIONS = 16) and the fit checkpoint format.
+
+At runtime it uses Hugging Face transformers (Apache License 2.0) and, for Kimi-K3, the modelling code shipped
+with the moonshotai/Kimi-K3 checkpoint. Neither of these, nor any model weights, is redistributed here.
